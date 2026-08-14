@@ -1,3 +1,4 @@
+birol.tech
 ## Hi there 👋
 Check out my projects:  
 https://stockfinderai.birol.tech  
